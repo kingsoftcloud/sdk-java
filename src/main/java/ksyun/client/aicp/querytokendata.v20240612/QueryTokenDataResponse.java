@@ -74,10 +74,6 @@ public class QueryTokenDataResponse extends BaseResponseModel {
         @JsonProperty("TotalImageCount")
         private Long TotalImageCount;
 
-        /**生成视频时长（s）*/
-        @JsonProperty("TotalVideoDuration")
-        private Long TotalVideoDuration;
-
         /**网页解析次数*/
         @JsonProperty("TotalWebParser")
         private Long TotalWebParser;
