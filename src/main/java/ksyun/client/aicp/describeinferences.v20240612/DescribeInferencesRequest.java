@@ -39,6 +39,13 @@ public class DescribeInferencesRequest{
 
     }
 
+    /**任务范围，有效值：
+- undeleted，未删除任务
+- deleted，已删除任务
+- all，全量任务*/
+    @KsYunField(name="Scope")
+    private String Scope;
+
     /**单次调用可返回的最大条目数量*/
     @KsYunField(name="PageSize")
     private Integer PageSize;

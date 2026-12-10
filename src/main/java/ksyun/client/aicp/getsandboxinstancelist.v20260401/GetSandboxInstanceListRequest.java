@@ -31,4 +31,8 @@ public class GetSandboxInstanceListRequest{
     @KsYunField(name="PageSize")
     private Integer PageSize;
 
+    /**运行时后端过滤，可选值：KCI、MicroVM*/
+    @KsYunField(name="RuntimeBackend")
+    private String RuntimeBackend;
+
 }

@@ -86,6 +86,62 @@ public class QueryTokenDataResponse extends BaseResponseModel {
         @JsonProperty("GroupByValue")
         private String GroupByValue;
 
+        /**输入图片张数*/
+        @JsonProperty("TotalInputImageCount")
+        private Long TotalInputImageCount;
+
+        /**视频时长，单位秒*/
+        @JsonProperty("TotalVideoDuration")
+        private Double TotalVideoDuration;
+
+        /**音频缓存token量*/
+        @JsonProperty("TotalCacheAudioToken")
+        private Long TotalCacheAudioToken;
+
+        /**图片缓存token量*/
+        @JsonProperty("TotalCacheImageToken")
+        private Long TotalCacheImageToken;
+
+        /**显式缓存量（qwen系列模型专有）*/
+        @JsonProperty("TotalEphemeralCacheToken")
+        private Long TotalEphemeralCacheToken;
+
+        /**音频缓存未命中token量*/
+        @JsonProperty("TotalCacheMissAudioToken")
+        private Long TotalCacheMissAudioToken;
+
+        /**图片缓存未命中token量*/
+        @JsonProperty("TotalCacheMissImageToken")
+        private Long TotalCacheMissImageToken;
+
+        /**文本转语音文字数*/
+        @JsonProperty("TotalVoiceWordCount")
+        private Long TotalVoiceWordCount;
+
+        /**图片输出token量*/
+        @JsonProperty("TotalImageOutputToken")
+        private Long TotalImageOutputToken;
+
+        /**文本输出token量*/
+        @JsonProperty("TotalTextOutputToken")
+        private Long TotalTextOutputToken;
+
+        /**5分钟缓存写入量*/
+        @JsonProperty("TotalCreationCache5mToken")
+        private Long TotalCreationCache5mToken;
+
+        /**1小时缓存写入量*/
+        @JsonProperty("TotalCreationCache1hToken")
+        private Long TotalCreationCache1hToken;
+
+        /**30分钟缓存写入量*/
+        @JsonProperty("TotalCreationCache30mToken")
+        private Long TotalCreationCache30mToken;
+
+        /**12小时缓存写入量*/
+        @JsonProperty("TotalCreationCache12hToken")
+        private Long TotalCreationCache12hToken;
+
     }
 
     /**总的缓存命中量*/
@@ -147,5 +203,13 @@ public class QueryTokenDataResponse extends BaseResponseModel {
     /**总的1小时缓存写入量*/
     @JsonProperty("SumTotalCreationCache1hToken")
     private Long SumTotalCreationCache1hToken;
+
+    /**总的30分支缓存写入*/
+    @JsonProperty("SumTotalCreationCache30mToken")
+    private Long SumTotalCreationCache30mToken;
+
+    /**总的12小时缓存写入*/
+    @JsonProperty("SumTotalCreationCache12hToken")
+    private Long SumTotalCreationCache12hToken;
 
 }

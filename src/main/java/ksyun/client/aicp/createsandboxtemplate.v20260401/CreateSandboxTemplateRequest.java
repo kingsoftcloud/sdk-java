@@ -369,4 +369,8 @@ public class CreateSandboxTemplateRequest{
     @KsYunField(name="InstanceQuota")
     private Integer InstanceQuota;
 
+    /**沙箱运行时后端类型。可选值KCI/MicroVM*/
+    @KsYunField(name="RuntimeBackend")
+    private String RuntimeBackend;
+
 }

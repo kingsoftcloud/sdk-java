@@ -283,6 +283,14 @@ public class DescribeInferencesResponse extends BaseResponseModel {
         @JsonProperty("ConsistentHashHeader")
         private String ConsistentHashHeader;
 
+        /**任务是否已删除*/
+        @JsonProperty("Deleted")
+        private Boolean Deleted;
+
+        /**任务删除时间*/
+        @JsonProperty("DeleteTime")
+        private String DeleteTime;
+
     }
 
 }

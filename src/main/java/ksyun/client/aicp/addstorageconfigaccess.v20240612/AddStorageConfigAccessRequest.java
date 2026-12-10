@@ -26,16 +26,11 @@ public class AddStorageConfigAccessRequest{
     @KsYunField(name="SharedGroupId")
     private String SharedGroupId;
 
-    /**权限类型
-KPFS存储配置权限枚举值：
+    /**存储配置权限枚举值：
 - writer_mnt_w 管理员（读写）
 - writer 管理员（只读）
 - reader_mnt_w 普通成员（读写）
-- reader普通成员（只读）
-
-KS3存储配置权限枚举值：
-- writer 管理员
-- reader普通成员*/
+- reader普通成员（只读）*/
     @KsYunField(name="Permission")
     private String Permission;
 

@@ -19,8 +19,8 @@ public class ModifyAccessGroupMemberRoleRequest{
     private String AccessGroupId;
 
     /**目标子账号ID*/
-    @KsYunField(name="UserId")
-    private String UserId;
+    @KsYunField(name="KsyunUserId")
+    private String KsyunUserId;
 
     /**新角色，枚举值：
 - writer，管理员

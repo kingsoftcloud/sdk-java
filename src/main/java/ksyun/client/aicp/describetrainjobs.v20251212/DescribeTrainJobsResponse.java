@@ -328,6 +328,47 @@ public class DescribeTrainJobsResponse extends BaseResponseModel {
         @JsonProperty("UseIdleResource")
         private Boolean UseIdleResource;
 
+        /**任务是否已删除*/
+        @JsonProperty("Deleted")
+        private Boolean Deleted;
+
+        /**任务删除时间*/
+        @JsonProperty("DeleteTime")
+        private String DeleteTime;
+
+        /**容器版本，有效值：
+ - v1 (1.0版本)
+ - v2 (2.0版本)*/
+        @JsonProperty("KceVersion")
+        private String KceVersion;
+
+    }
+
+    /**故障处理配置*/
+    @JsonProperty("SelfHealingConfigs")
+    private SelfHealingConfigsDto SelfHealingConfigs;
+
+    @Data
+    @ToString
+    public static class SelfHealingConfigsDto {
+        /**触发条件
+- NodeFailure (节点故障)
+- JobFailure (任务失败)*/
+        @JsonProperty("Triggers")
+        private List<String> Triggers;
+
+        /**重启间隔, 单位：分钟*/
+        @JsonProperty("Interval")
+        private Integer Interval;
+
+        /**最大重启次数，单位：次*/
+        @JsonProperty("MaxRestartCount")
+        private Integer MaxRestartCount;
+
+        /**当前重启次数*/
+        @JsonProperty("CurrentRestartCount")
+        private Integer CurrentRestartCount;
+
     }
 
 }

@@ -176,4 +176,54 @@ public class CreateMcpServerRequest{
     @KsYunField(name="McpType")
     private String McpType;
 
+    /**网络访问类型：仅公网 / 仅内网 / 公网+内网；默认 Public 走公网原逻辑*/
+    @KsYunField(name="AccessType")
+    private String AccessType;
+
+    /**内网 VPC 互访网络配置*/
+    @KsYunField(name="NetworkConfig")
+    private NetworkConfigDto NetworkConfig;
+
+    @Data
+    @ToString
+    public static class NetworkConfigDto {
+        /**用户侧 VPC ID*/
+        @KsYunField(name="VpcId")
+        private String VpcId;
+
+        /**用户侧云服务器所在子网 ID*/
+        @KsYunField(name="SubnetId")
+        private String SubnetId;
+
+        /**用户侧终端子网 ID（新建用户侧负载均衡用，LB 建在此子网）*/
+        @KsYunField(name="TerminalSubnetId")
+        private String TerminalSubnetId;
+
+        /**安全组 ID*/
+        @KsYunField(name="SecurityGroupId")
+        private String SecurityGroupId;
+
+        /**可用区（如 cn-beijing-6a，ProxyRuntime 代码部署走内网时传给 runtime 平台）*/
+        @KsYunField(name="AvailabilityZone")
+        private String AvailabilityZone;
+
+        /**用户侧后端服务器 ip:port 列表*/
+        @KsYunField(name="BackendServerUrls",type=2)
+        private List<NetworkConfigBackendServerUrlsDto> BackendServerUrlsList;
+
+        @Data
+        @ToString
+        public static class NetworkConfigBackendServerUrlsDto {
+            /**IP*/
+            @KsYunField(name="Ip")
+            private String Ip;
+
+            /**服务端口*/
+            @KsYunField(name="Port")
+            private Integer Port;
+
+        }
+
+    }
+
 }

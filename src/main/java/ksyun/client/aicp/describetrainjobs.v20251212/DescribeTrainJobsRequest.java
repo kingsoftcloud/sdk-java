@@ -69,4 +69,11 @@ public class DescribeTrainJobsRequest{
     @KsYunField(name="Sort")
     private String Sort;
 
+    /**任务范围，有效值：
+- undeleted，未删除任务
+- deleted，已删除任务
+- all，全量任务*/
+    @KsYunField(name="Scope")
+    private String Scope;
+
 }

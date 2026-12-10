@@ -162,6 +162,10 @@ public class GetSandboxInstanceListResponse extends BaseResponseModel {
 
             }
 
+            /**运行时后端（KCI/MicroVM）*/
+            @JsonProperty("RuntimeBackend")
+            private String RuntimeBackend;
+
         }
 
         /***/

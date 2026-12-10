@@ -48,4 +48,8 @@ public class StartSandboxInstanceResponse extends BaseResponseModel {
 
     }
 
+    /**沙箱运行时后端（KCI/MicroVM）*/
+    @JsonProperty("RuntimeBackend")
+    private String RuntimeBackend;
+
 }

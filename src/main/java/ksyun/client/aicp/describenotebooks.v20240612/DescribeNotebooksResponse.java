@@ -348,6 +348,20 @@ public class DescribeNotebooksResponse extends BaseResponseModel {
 
         }
 
+        /**任务是否已删除*/
+        @JsonProperty("Deleted")
+        private Boolean Deleted;
+
+        /**任务删除时间*/
+        @JsonProperty("DeleteTime")
+        private String DeleteTime;
+
+        /**容器版本，有效值：
+ - v1 (1.0版本)
+ - v2 (2.0版本)*/
+        @JsonProperty("KceVersion")
+        private String KceVersion;
+
     }
 
     /**总数据条数*/

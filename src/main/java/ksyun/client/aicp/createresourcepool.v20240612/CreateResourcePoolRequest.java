@@ -76,4 +76,10 @@ public class CreateResourcePoolRequest{
     @KsYunField(name="VolumeQuota")
     private Integer VolumeQuota;
 
+    /**容器版本，有效值：
+ - v1 (1.0版本)
+ - v2 (2.0版本)*/
+    @KsYunField(name="KceVersion")
+    private String KceVersion;
+
 }

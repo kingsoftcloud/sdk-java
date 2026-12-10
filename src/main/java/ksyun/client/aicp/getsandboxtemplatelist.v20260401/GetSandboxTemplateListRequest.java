@@ -30,4 +30,8 @@ public class GetSandboxTemplateListRequest{
     @KsYunField(name="PageSize")
     private Integer PageSize;
 
+    /**沙箱运行时后端，可选值：KCI/MicroVM*/
+    @KsYunField(name="RuntimeBackend")
+    private String RuntimeBackend;
+
 }

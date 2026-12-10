@@ -129,6 +129,12 @@ public class DescribeResourcePoolsResponse extends BaseResponseModel {
         @JsonProperty("VolumeAllocated")
         private Integer VolumeAllocated;
 
+        /**容器版本，有效值：
+ - v1 (1.0版本)
+ - v2 (2.0版本)*/
+        @JsonProperty("KceVersion")
+        private String KceVersion;
+
     }
 
     /**资源组总数*/

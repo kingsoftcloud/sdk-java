@@ -49,10 +49,6 @@ public class CreateTrainJobRequest{
     @KsYunField(name="AccessType")
     private String AccessType;
 
-    /**故障自愈*/
-    @KsYunField(name="SelfHealing")
-    private Boolean SelfHealing;
-
     /**最长运行时长(小时)*/
     @KsYunField(name="MaxRuntimeHour")
     private Long MaxRuntimeHour;
@@ -237,5 +233,32 @@ public class CreateTrainJobRequest{
     /**是否开启RDMA依赖包检测（只对pytorch框架生效）*/
     @KsYunField(name="EnableRDMADepsCheck")
     private Boolean EnableRDMADepsCheck;
+
+    /**故障自愈*/
+    @KsYunField(name="SelfHealing")
+    private Boolean SelfHealing;
+
+    /**故障处理配置*/
+    @KsYunField(name="SelfHealingConfigs")
+    private SelfHealingConfigsDto SelfHealingConfigs;
+
+    @Data
+    @ToString
+    public static class SelfHealingConfigsDto {
+        /**触发条件
+- NodeFailure (节点故障)
+- JobFailure (任务失败)*/
+        @KsYunField(name="Triggers",type=2)
+        private List<String> TriggersList;
+
+        /**重启间隔, 单位：分钟*/
+        @KsYunField(name="Interval")
+        private Integer Interval;
+
+        /**最大重启次数，单位：次*/
+        @KsYunField(name="MaxRestartCount")
+        private Integer MaxRestartCount;
+
+    }
 
 }
